@@ -1,0 +1,9 @@
+# Create a .env.local file in your project root with these variables:
+# For client-side access, variables must start with NEXT_PUBLIC_
+
+NEXT_PUBLIC_API_URL=https://jsonplaceholder.typicode.com/posts/1
+NEXT_PUBLIC_API_TOKEN=your-token-here
+
+# Example with a real API:
+# NEXT_PUBLIC_API_URL=https://api.example.com/data
+# NEXT_PUBLIC_API_TOKEN=sk-1234567890abcdef
